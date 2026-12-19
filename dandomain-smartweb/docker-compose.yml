@@ -1,0 +1,13 @@
+services:
+  connector:
+    build: .
+    ports:
+      - "3080:3080"
+    env_file:
+      - .env
+    volumes:
+      - connector-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  connector-data:

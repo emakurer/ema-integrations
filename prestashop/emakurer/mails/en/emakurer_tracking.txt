@@ -1,0 +1,10 @@
+Hello {firstname} {lastname},
+
+Your order {order_name} has been created with EMA Kurer.
+
+Tracking number: {tracking_number}
+Track your delivery: {tracking_url}
+
+{delivery_sentence}
+
+{shop_name}

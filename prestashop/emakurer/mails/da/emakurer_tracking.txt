@@ -1,0 +1,10 @@
+Hej {firstname} {lastname},
+
+Din ordre {order_name} er oprettet hos EMA Kurer.
+
+Trackingnummer: {tracking_number}
+Spor din levering: {tracking_url}
+
+{delivery_sentence}
+
+{shop_name}

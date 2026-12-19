@@ -1,0 +1,20 @@
+{
+  "name": "ema-kurer-shoporama",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EMA Kurer Shoporama connector: evening parcels, tracking and labels.",
+  "author": "EMA Kurer ApS",
+  "license": "MIT",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}

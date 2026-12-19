@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>emakurer</name>
+    <displayName><![CDATA[EMA Kurer]]></displayName>
+    <version><![CDATA[1.0.0]]></version>
+    <description><![CDATA[Aftenlevering kl. 18:15–22:30 til Sjælland. Tørre pakker. Opretter pakken hos EMA Kurer.]]></description>
+    <author><![CDATA[EMA Kurer ApS]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+</module>

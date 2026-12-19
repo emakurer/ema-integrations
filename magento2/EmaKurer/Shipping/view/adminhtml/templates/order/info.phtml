@@ -1,0 +1,48 @@
+<?php
+/**
+ * @var \EmaKurer\Shipping\Block\Adminhtml\Order\View\Info $block
+ */
+if (!$block->canShow()) {
+    return;
+}
+$tracking = $block->getTrackingNumber();
+$trackingUrl = $block->getTrackingUrl();
+$error = $block->getError();
+?>
+<section class="admin__page-section ema-kurer-order-info">
+    <div class="admin__page-section-title">
+        <span class="title"><?= $block->escapeHtml(__('EMA Kurer')) ?></span>
+    </div>
+    <div class="admin__page-section-content">
+        <?php if ($error !== '' && $tracking === '') : ?>
+            <p class="message message-error"><?= $block->escapeHtml($error) ?></p>
+        <?php endif; ?>
+        <?php if ($tracking === '') : ?>
+            <p>
+                <a class="action-default" href="<?= $block->escapeUrl($block->getCreateUrl()) ?>">
+                    <?= $block->escapeHtml(__('Create EMA Kurer parcel')) ?>
+                </a>
+            </p>
+        <?php else : ?>
+            <p>
+                <?= $block->escapeHtml(__('Tracking number')) ?>:
+                <code><?= $block->escapeHtml($tracking) ?></code>
+            </p>
+            <?php if ($trackingUrl !== '') : ?>
+                <p>
+                    <a href="<?= $block->escapeUrl($trackingUrl) ?>" target="_blank" rel="noopener noreferrer">
+                        <?= $block->escapeHtml(__('Track parcel')) ?>
+                    </a>
+                </p>
+            <?php endif; ?>
+            <p>
+                <a class="action-default" href="<?= $block->escapeUrl($block->getLabelUrl('pdf')) ?>">
+                    <?= $block->escapeHtml(__('Download EMA label (PDF)')) ?>
+                </a>
+                <a class="action-default" href="<?= $block->escapeUrl($block->getLabelUrl('zpl')) ?>">
+                    <?= $block->escapeHtml(__('Download EMA label (ZPL)')) ?>
+                </a>
+            </p>
+        <?php endif; ?>
+    </div>
+</section>

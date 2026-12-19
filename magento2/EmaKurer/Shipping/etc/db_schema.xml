@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="sales_order">
+        <column xsi:type="varchar" name="ema_kurer_tracking_number" nullable="true" length="64"
+                comment="EMA Kurer Tracking Number"/>
+        <column xsi:type="varchar" name="ema_kurer_tracking_url" nullable="true" length="255"
+                comment="EMA Kurer Tracking URL"/>
+        <column xsi:type="varchar" name="ema_kurer_label_url" nullable="true" length="255"
+                comment="EMA Kurer Admin Label URL"/>
+        <column xsi:type="varchar" name="ema_kurer_parcel_id" nullable="true" length="64"
+                comment="EMA Kurer Parcel Id"/>
+        <column xsi:type="varchar" name="ema_kurer_error" nullable="true" length="255"
+                comment="EMA Kurer Last Error"/>
+    </table>
+</schema>

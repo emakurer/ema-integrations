@@ -1,0 +1,21 @@
+{
+  "name": "ema-kurer-dandomain-smartweb",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "EMA Kurer connector for Dandomain Webshop and SmartWeb / HostedShop.",
+  "author": "EMA Kurer ApS",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.1"
+  }
+}

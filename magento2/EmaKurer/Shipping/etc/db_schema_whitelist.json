@@ -1,0 +1,11 @@
+{
+    "sales_order": {
+        "column": {
+            "ema_kurer_tracking_number": true,
+            "ema_kurer_tracking_url": true,
+            "ema_kurer_label_url": true,
+            "ema_kurer_parcel_id": true,
+            "ema_kurer_error": true
+        }
+    }
+}

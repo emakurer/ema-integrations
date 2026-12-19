@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="EmaKurer\Shipping\Lib\HttpClientInterface"
+                type="EmaKurer\Shipping\Lib\CurlHttpClient"/>
+    <type name="EmaKurer\Shipping\Lib\CurlHttpClient">
+        <arguments>
+            <argument name="timeoutSeconds" xsi:type="number">20</argument>
+        </arguments>
+    </type>
+    <virtualType name="EmaKurer\Shipping\Logger\Handler" type="Magento\Framework\Logger\Handler\Base">
+        <arguments>
+            <argument name="fileName" xsi:type="string">/var/log/ema_kurer.log</argument>
+        </arguments>
+    </virtualType>
+    <virtualType name="EmaKurer\Shipping\Logger\Logger" type="Magento\Framework\Logger\Monolog">
+        <arguments>
+            <argument name="name" xsi:type="string">ema_kurer</argument>
+            <argument name="handlers" xsi:type="array">
+                <item name="system" xsi:type="object">EmaKurer\Shipping\Logger\Handler</item>
+            </argument>
+        </arguments>
+    </virtualType>
+    <type name="EmaKurer\Shipping\Model\Service\DebugLogger">
+        <arguments>
+            <argument name="logger" xsi:type="object">EmaKurer\Shipping\Logger\Logger</argument>
+        </arguments>
+    </type>
+</config>
